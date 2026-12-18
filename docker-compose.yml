@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: polymorphic_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: polymorphic
+      POSTGRES_PASSWORD: polymorphic_pass
+      POSTGRES_DB: polymorphic_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - polymorphic_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U polymorphic -d polymorphic_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  polymorphic_pgdata:

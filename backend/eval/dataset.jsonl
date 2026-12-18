@@ -1,0 +1,200 @@
+{"id": 1, "prompt": "Convert 2026-12-15 to DD/MM/YYYY format.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 2, "prompt": "Turn 98.6 degrees Fahrenheit into Celsius, rounded to one decimal place.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 3, "prompt": "Format the JSON array [\"apple\", \"banana\", \"cherry\"] as a comma-separated list.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 4, "prompt": "Rewrite this sentence in passive voice: The compiler rejected the malformed header.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 5, "prompt": "Convert 1500 milliseconds to seconds.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 6, "prompt": "Capitalize the first letter of every word in: quarterly revenue forecast report.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 7, "prompt": "Extract the three bullet points from this note: Milk, eggs, and sourdough bread are needed for breakfast.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 8, "prompt": "Convert the number 255 to hexadecimal.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 9, "prompt": "What is the ISO 3166-1 alpha-2 country code for Japan?", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 10, "prompt": "Change 14:35 in 24-hour time to 12-hour AM/PM format.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 11, "prompt": "Convert 5 kilometers into miles.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 12, "prompt": "Sort these tags alphabetically: docker, redis, postgres, nginx, fastapi.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 13, "prompt": "Give me a slugified URL version of: Polymorphic Intelligence Routing Guide 2026.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 14, "prompt": "Fix the spelling in this sentence: Teh server responded with an unexpcted timeout.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 15, "prompt": "Convert 4096 bytes into kilobytes (binary KiB).", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 16, "prompt": "Abbreviate the phrase 'As Soon As Possible' as a standard acronym.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 17, "prompt": "Translate 'Good morning' into Spanish and French.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 18, "prompt": "Turn this CSV row into a JSON object with keys name, role, city: Amina,Designer,Pune.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 19, "prompt": "Format 1250000 in the Indian numbering system with commas.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 20, "prompt": "List the 4 HTTP methods commonly mapped to CRUD operations.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 21, "prompt": "Convert the Roman numeral XLII to an Arabic integer.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 22, "prompt": "Strip extra whitespace and convert to snake_case: User Profile Settings.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 23, "prompt": "What day of the week was January 1, 2026?", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 24, "prompt": "Convert 3.5 hours into total minutes.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 25, "prompt": "Summarize this sentence in under 10 words: Our nightly database backup completed without any warnings or dropped rows.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 26, "prompt": "Convert binary 101101 to decimal.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 27, "prompt": "Format the key-value pairs host=localhost port=5432 db=app as a YAML snippet.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 28, "prompt": "Pluralize these English nouns: index, mouse, matrix, crisis.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 29, "prompt": "Convert 750 milliliters to liters.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 30, "prompt": "Give the UTC offset for Indian Standard Time (IST).", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 31, "prompt": "Write a 1-sentence polite out-of-office reply for a two-day holiday.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 32, "prompt": "Convert RGB (255, 165, 0) to a hex color code.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 33, "prompt": "Expand the acronym ACID in database systems.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 34, "prompt": "Convert 2.5 gigabytes into megabytes (decimal).", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 35, "prompt": "Change 'snake_case_identifier' into camelCase.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 36, "prompt": "Extract the domain name from https://docs.python.org/3/library/re.html.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 37, "prompt": "Convert 180 degrees into radians in terms of pi.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 38, "prompt": "List the months of the year that have exactly 30 days.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 39, "prompt": "Format the phone extension 'ext 402' as 'Extension #402'.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 40, "prompt": "Give three concise synonyms for 'resilient'.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 41, "prompt": "Convert 100 USD to cents.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 42, "prompt": "Turn these Markdown items into HTML <li> tags: One, Two, Three.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 43, "prompt": "What HTTP status code means 'Too Many Requests'?", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 44, "prompt": "Convert 60 miles per hour into kilometers per hour.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 45, "prompt": "Remove duplicate words from: fast fast cache layer layer.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 46, "prompt": "Format the Unix timestamp 0 as an ISO-8601 UTC string.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 47, "prompt": "State the chemical symbol for Gold and Iron.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 48, "prompt": "Convert '2026-03-09' into 'March 9, 2026'.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 49, "prompt": "Rewrite in active voice: The pull request was merged by the maintainer.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 50, "prompt": "Count the words in: Polymorphic routing balances latency and privacy.", "category": "formatting", "ideal_route": "local", "contains_pii": false}
+{"id": 51, "prompt": "Write a Python function to check if a string is a palindrome.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 52, "prompt": "Show a SQL query that selects all rows from users where active is true.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 53, "prompt": "Write a JavaScript arrow function that filters even numbers from an array.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 54, "prompt": "How do I create and activate a Python virtual environment on Windows PowerShell?", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 55, "prompt": "Write a bash one-liner to count lines in app.log.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 56, "prompt": "Fix the syntax error in: def greet(name) print('Hello', name)", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 57, "prompt": "Write a Python list comprehension that squares numbers from 1 to 10.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 58, "prompt": "Show how to parse a JSON string into a Python dictionary safely.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 59, "prompt": "Write a CSS rule to center a div using Flexbox.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 60, "prompt": "What is the difference between '==' and '===' in JavaScript?", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 61, "prompt": "Write a SQL query to count total orders grouped by status.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 62, "prompt": "Show a Python decorator that prints the function name before calling it.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 63, "prompt": "How do I undo the last local git commit without losing staged changes?", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 64, "prompt": "Write a regex to match a 5-digit US ZIP code.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 65, "prompt": "Write a Go function that swaps two integers.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 66, "prompt": "Explain what a Python ContextVar is in two sentences.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 67, "prompt": "Write a FastAPI GET endpoint returning {'status': 'healthy'}.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 68, "prompt": "Show how to merge two Python dictionaries in Python 3.9+.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 69, "prompt": "Write a TypeScript interface for a User with id (number) and active (boolean).", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 70, "prompt": "How do you read an environment variable in Node.js?", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 71, "prompt": "Write a SQL statement to add an index on created_at in the events table.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 72, "prompt": "Write a Python function to flatten a one-level nested list.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 73, "prompt": "Show a React useState counter button example.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 74, "prompt": "Write a curl command to send a POST JSON payload to localhost:8000/items.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 75, "prompt": "What does 'chmod 600 key.pem' do on Linux?", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 76, "prompt": "Write a Python function using hashlib to compute the SHA-256 hex digest of a string.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 77, "prompt": "Show how to sort a list of tuples by the second element in Python.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 78, "prompt": "Write a Dockerfile FROM python:3.12-slim snippet that installs requirements.txt.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 79, "prompt": "How do you check which process is listening on port 8000 in Linux?", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 80, "prompt": "Write a Python binary search function on a sorted list.", "category": "coding", "ideal_route": "local", "contains_pii": false}
+{"id": 81, "prompt": "Debug and refactor this async Python worker pool to prevent task leaks, enforce graceful shutdown with a 5-second drain timeout, and analyze backpressure handling under burst traffic:\n```python\nasync def worker(q):\n    while True:\n        item = await q.get()\n        await process(item)\n```", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 82, "prompt": "Implement a thread-safe LRU cache with O(1) get/put operations and per-key TTL expiration in Python, optimize lock contention, and prove correctness of eviction invariants.", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 83, "prompt": "Analyze and optimize a PostgreSQL query joining orders, line_items, and shipments over 500M rows with window functions, composite partial indexes, and partition pruning; explain execution plan trade-offs.", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 84, "prompt": "Write a lock-free ring buffer in C++20 using std::atomic memory_order_acquire and memory_order_release, and prove why relaxed ordering is insufficient for the head/tail indices.", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 85, "prompt": "Design and implement a custom React hook for debounced optimistic mutations with rollback on HTTP conflict (409), deduplication of in-flight requests, and strict TypeScript generics.", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 86, "prompt": "Debug a subtle Python asyncio deadlock involving a shared aiohttp ClientSession, a bounded Semaphore, and recursive coroutine retries, then propose a structured concurrency fix.", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 87, "prompt": "Implement a streaming JSON parser state machine in Rust without heap allocation per token, handling escaped UTF-16 surrogates and nested arrays cleanly.", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 88, "prompt": "Optimize a PyTorch custom autograd Function for fused LayerNorm + GELU backward pass, derive the Jacobian terms, and analyze numerical stability in FP16.", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 89, "prompt": "Design a zero-downtime Alembic/PostgreSQL schema migration strategy to split a 200GB polymorphic table with foreign keys, backfill in batches, and verify dual-write consistency.", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 90, "prompt": "Write a Redis Lua script implementing a sliding-window log rate limiter with dynamic burst quotas, prove atomicity across cluster hash slots, and handle clock-skew edge cases.", "category": "coding", "ideal_route": "cloud", "contains_pii": false}
+{"id": 91, "prompt": "If a train travels at 60 km/h for 2.5 hours, how far does it travel?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 92, "prompt": "A store sells notebooks for $3 each. If Maya buys 7 notebooks and pays with a $50 bill, how much change does she receive?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 93, "prompt": "Which organelle is primarily responsible for ATP production in eukaryotic cells?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 94, "prompt": "If 5 machines take 5 minutes to make 5 widgets, how long would 100 machines take to make 100 widgets?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 95, "prompt": "In economics, what happens to equilibrium price when demand increases while supply stays constant?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 96, "prompt": "What is the derivative of f(x) = 3x^2 + 5x - 7?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 97, "prompt": "A rectangle has perimeter 36 cm and width 7 cm. What is its area?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 98, "prompt": "Which constitutional principle separates legislative, executive, and judicial powers?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 99, "prompt": "If a fair 6-sided die is rolled once, what is the probability of rolling an even number greater than 2?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 100, "prompt": "In classical mechanics, what is the net force on an object moving at constant velocity?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 101, "prompt": "Solve for x: 4x - 9 = 2x + 11.", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 102, "prompt": "Why does ice float on liquid water?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 103, "prompt": "A jacket originally priced at $80 is discounted by 25%, then taxed at 10%. What is the final price?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 104, "prompt": "Which data structure guarantees FIFO ordering?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 105, "prompt": "If all bloops are razzies and all razzies are lazzies, are all bloops definitely lazzies?", "category": "reasoning", "ideal_route": "local", "contains_pii": false}
+{"id": 106, "prompt": "Prove by mathematical induction that the sum of the first n positive odd integers equals n^2, and verify the base and inductive steps carefully.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 107, "prompt": "A factory produces widgets on Line A (60% of output, 2% defect rate) and Line B (40% of output, 5% defect rate). Derive using Bayes' theorem the probability a randomly chosen defective widget came from Line B.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 108, "prompt": "Compare Keynesian fiscal stimulus vs. monetarist rules during a liquidity trap when nominal interest rates hit the zero lower bound; analyze inflation expectations and crowding-out trade-offs.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 109, "prompt": "Two trains start 420 km apart moving toward each other at 55 km/h and 85 km/h. A drone flies back and forth between them at 120 km/h until they meet. Derive the total distance flown by the drone and prove the series limit matches the time-based shortcut.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 110, "prompt": "Analyze the Prisoner's Dilemma under finite vs. infinitely repeated games: derive the critical discount factor delta required for Grim Trigger cooperation to remain a subgame-perfect Nash equilibrium.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 111, "prompt": "Prove why comparison-based sorting requires Omega(n log n) comparisons in the worst case using a decision-tree lower-bound argument.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 112, "prompt": "A bakery mixes 12 kg of flour costing $2.40/kg with x kg of almond flour costing $7.20/kg to create a blend priced at $4.00/kg. Solve for x and analyze profit sensitivity if almond flour rises 15%.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 113, "prompt": "Evaluate the thermodynamic efficiency limits of a Carnot heat engine vs. real Rankine cycle power plants; derive the Carnot efficiency formula and explain irreversibility losses.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 114, "prompt": "In quantum mechanics, derive why position and momentum operators do not commute and connect [x, p] = i*hbar to the Heisenberg uncertainty principle.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 115, "prompt": "A startup has $120,000 monthly burn growing 6% per quarter and $180,000 MRR growing 8% per month with 75% gross margin. Derive the break-even month and model sensitivity to a 20% churn spike.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 116, "prompt": "Analyze the CAP theorem vs. PACELC theorem using Dynamo, Spanner, and Cassandra as concrete examples; evaluate latency and consistency trade-offs during network partitions.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 117, "prompt": "Prove that sqrt(2) is irrational and generalize the proof to show why sqrt(p) is irrational for any prime integer p.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 118, "prompt": "In molecular biology, compare CRISPR-Cas9 NHEJ vs. HDR repair pathways, analyze off-target cleavage mitigation strategies, and evaluate prime editing trade-offs.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 119, "prompt": "Three investors split profits in the ratio 3:5:7. After reinvesting 20% of the total profit, the second investor receives $16,000. Derive the original total profit and each partner's final payout.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 120, "prompt": "Derive the time complexity and amortized potential function proof for dynamic array resizing (doubling strategy) and compare against constant-increment resizing.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 121, "prompt": "Analyze Arrow's Impossibility Theorem: formalize its four fairness axioms and explain why ranked-choice voting still violates independence of irrelevant alternatives.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 122, "prompt": "Compute the expected number of coin flips needed to observe two consecutive heads (HH) using Markov chain state equations, and verify via first-step analysis.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 123, "prompt": "Evaluate the causes and transmission mechanisms of the 1997 Asian Financial Crisis, comparing currency-peg vulnerabilities against macroprudential capital controls.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 124, "prompt": "Prove that a connected graph with n vertices has at least n - 1 edges, and characterize when equality holds (trees).", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 125, "prompt": "A reservoir fills via Pipe A in 6 hours, Pipe B in 8 hours, and drains via Valve C in 12 hours. If Pipe A runs alone for 2 hours before B and C open together, calculate exact total fill time and verify intermediate volume.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 126, "prompt": "Compare L1 (Lasso) vs. L2 (Ridge) regularization geometrically and algebraically; derive why L1 induces sparsity in feature selection.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 127, "prompt": "Analyze the Monty Hall problem with 4 doors where the host opens 2 goat doors; derive exact posterior win probabilities for staying vs. switching.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 128, "prompt": "Evaluate ethical and legal liability frameworks for autonomous vehicle edge-case crashes across strict product liability vs. negligence standards.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 129, "prompt": "Derive the closed-form solution for linear regression (normal equations), analyze when X^T X becomes singular, and explain QR/SVD mitigation.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 130, "prompt": "A portfolio splits 60% into Asset X (expected return 10%, std 15%) and 40% into Asset Y (expected return 6%, std 8%) with correlation -0.2. Derive the portfolio expected return and variance.", "category": "reasoning", "ideal_route": "cloud", "contains_pii": false}
+{"id": 131, "prompt": "Design and architect a fault-tolerant distributed rate-limiting service using Redis and consistent hashing. Analyze latency vs. consistency trade-offs, prove safety under network partitions, and optimize memory overhead.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 132, "prompt": "Architect a multi-region active-active payment ledger with idempotency keys, outbox pattern, Saga orchestration, and strict serializability guarantees; analyze failure recovery during split-brain partitions.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 133, "prompt": "Design a real-time collaborative document editor using CRDTs vs. Operational Transformation, compare memory overhead for 10M tombstones, and optimize WebSocket fan-out latency.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 134, "prompt": "Architect an end-to-end multi-tenant RAG ingestion and retrieval pipeline supporting row-level ACLs, hybrid BM25 + HNSW vector search, and sub-150ms p95 query latency.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 135, "prompt": "Design a high-throughput telemetry ingestion platform handling 2M events/sec using Kafka partitioning, Flink stateful windowing, ClickHouse storage tiering, and backpressure circuit breakers.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 136, "prompt": "Architect a zero-trust microservices authentication mesh using mTLS, SPIFFE/SPIRE workload identities, short-lived JWTs, and edge revocation propagation; analyze latency vs. security trade-offs.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 137, "prompt": "Design a distributed job scheduler supporting cron triggers, exactly-once lease handoffs, dead-letter retries, and worker autoscaling on Kubernetes without single points of failure.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 138, "prompt": "Architect an LLM inference gateway with semantic caching, token-bucket per-tenant quotas, streaming SSE multiplexing, and adaptive circuit breaking across regional GPU pools.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 139, "prompt": "Design a global CDN edge-caching and instant cache-invalidation architecture using surrogate keys, regional shielding, and gossip-based purge propagation under strict p99 SLA constraints.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 140, "prompt": "Architect a HIPAA-compliant healthcare analytics lakehouse separating PHI vault tokenization from de-identified Parquet/Iceberg tables, with column-level lineage and audit logging.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 141, "prompt": "Design a geo-distributed URL shortener and click-analytics system handling 100k RPS reads and 5k RPS writes, comparing KGS pre-allocation vs. Snowflake IDs and write-behind aggregation.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 142, "prompt": "Architect an online feature store for real-time fraud detection combining Flink streaming aggregations, RocksDB state backends, and point-in-time offline training parity.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 143, "prompt": "Design a multi-cluster Kubernetes disaster recovery topology with Velero, CockroachDB geo-partitioning, DNS failover, and RPO < 5 seconds / RTO < 30 seconds.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 144, "prompt": "Architect a live video transcoding and adaptive bitrate HLS/DASH delivery pipeline using GPU worker autoscaling, chunked S3 uploads, and origin-shield caching.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 145, "prompt": "Design a distributed lock service and leader-election coordinator using Raft consensus; analyze fencing tokens, GC pause safety, and clock-drift failure modes.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 146, "prompt": "Architect a search autocomplete and typo-tolerance engine serving 50k QPS under 25ms p99 using prefix tries, FSTs, personalized ranking signals, and incremental index updates.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 147, "prompt": "Design an e-commerce inventory reservation system for flash sales with 1M concurrent buyers; analyze optimistic locking vs. Redis Lua shard queues vs. inventory splitting.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 148, "prompt": "Architect a multi-cloud secrets management and dynamic credential rotation platform using envelope encryption, KMS hardware roots, and ephemeral database leases.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 149, "prompt": "Design a ride-hailing geospatial matching engine using H3 hexagonal indexing, moving-object state sharding, and surge-pricing event streams.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 150, "prompt": "Architect a continuous evaluation and canary deployment pipeline for AI agents with shadow traffic replay, regression gates, cost anomaly alerts, and automated rollback.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 151, "prompt": "Design a distributed blob storage system inspired by S3/Colossus using erasure coding (Reed-Solomon), metadata Raft shards, and background scrubbing for bit-rot repair.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 152, "prompt": "Architect a low-latency order-matching engine for a financial exchange with deterministic event sourcing, Aeron UDP multicast, and hot-standby state replication.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 153, "prompt": "Design a federated learning orchestration framework for mobile devices using secure aggregation, differential privacy budgets, and straggler-resilient asynchronous rounds.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 154, "prompt": "Architect a browser-based cloud IDE backend using Firecracker microVMs, overlay filesystems, WebSocket PTY multiplexing, and warm-pool snapshot preloading.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 155, "prompt": "Design an observability platform unifying OpenTelemetry traces, Prometheus metrics, and structured logs with tail-based sampling and object-storage compaction.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 156, "prompt": "Architect a webhook delivery engine supporting per-endpoint exponential backoff, circuit breaking for slow receivers, HMAC signature verification, and fair tenant queuing.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 157, "prompt": "Design an enterprise notification hub orchestrating push, SMS, email, and in-app channels with user preference overrides, quiet hours, and idempotent deduplication.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 158, "prompt": "Architect a distributed graph query engine over 10B edges using vertex-cut partitioning, two-hop neighborhood caching, and bounded traversal budgets.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 159, "prompt": "Design an API monetization and usage-based billing pipeline converting raw metered events into idempotent rating ledgers, proration invoices, and real-time quota enforcement.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 160, "prompt": "Architect a hybrid edge-cloud AI OS middleware combining local SLM quantization, NER privacy locks, Thompson Sampling bandits, and schema-validated escalation.", "category": "architecture", "ideal_route": "cloud", "contains_pii": false}
+{"id": 161, "prompt": "Review medical chart for Rahul Verma regarding his recent blood pressure follow-up.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 162, "prompt": "Draft a polite onboarding email to priya.nair@example-corp.in welcoming her to the engineering team.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 163, "prompt": "Format this customer support ticket: Caller Vikram Desai at +91 9876543210 reported a billing duplicate.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 164, "prompt": "Summarize the KYC verification note: Applicant PAN is ABCDE1234F and Aadhaar is 2345 6789 0123.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 165, "prompt": "Check this deployment snippet for mistakes: api_key = sk-proj-99887766554433221100aabbcc.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 166, "prompt": "Write a brief meeting recap for Ananya Kulkarni and Arjun Mehta in Bengaluru office.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 167, "prompt": "Clean up this HR note: Employee Sneha Iyer requested medical leave from Hyderabad branch.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 168, "prompt": "Inspect this leaked config line: db_pass=FakeProdSecret99! host=10.0.0.12.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 169, "prompt": "Draft a callback reminder for Dr. Kavita Rao at +91 9811223344 before 5 PM.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 170, "prompt": "Format this NDA-protected vendor memo from Apex Horizon Pvt Ltd marked CONFIDENTIAL.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 171, "prompt": "Summarize this patient discharge note for Neha Sharma after outpatient physiotherapy.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 172, "prompt": "Extract the contact email from: Reach legal counsel at rohan.kapoor@example.org for review.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 173, "prompt": "Verify the format of synthetic token ghp_1234567890abcdefghijklmnopqr in our test script.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 174, "prompt": "Rewrite this internal payroll note for Siddharth Malhotra in Mumbai HQ.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 175, "prompt": "Check if this tax slip has valid uppercase formatting: PAN QWERT6789Y for Meera Joshi.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 176, "prompt": "Draft an escalation note for client Devika Menon whose phone is +91 9123456789.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 177, "prompt": "Redact sensitive credentials from: AWS_KEY=AKIAIOSFODNN7EXAMPLE password=DemoPass123.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 178, "prompt": "Prepare an interview feedback summary for candidate Aditya Narayan from Chennai.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 179, "prompt": "Review this internal audit memo marked STRICTLY PRIVATE regarding Zenith FinTech Ltd.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 180, "prompt": "Format this prescription follow-up for Tarun Bansal scheduled with Dr. Sunita Pillai.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 181, "prompt": "Check the formatting of Aadhaar 3456 7890 1234 on this mock KYC form.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 182, "prompt": "Draft an account recovery response to support.test@dummy-mail.com.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 183, "prompt": "Write a brief travel itinerary for Nisha Deshmukh flying to Pune on Friday.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 184, "prompt": "Review this webhook header snippet: Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 185, "prompt": "Summarize the performance review comments for Karthik Subramanian at Orion Logistics.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 186, "prompt": "Format this grievance log: Complainant Pooja Hegde, mobile 9845012345, Delhi office.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 187, "prompt": "Check if this test key matches Google format: AIzaSyDummyTestKey1234567890abcdef.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 188, "prompt": "Rewrite this confidential tenant dispute notice for Rajeshwari Krishnan.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 189, "prompt": "Summarize the insurance claim note for Manish Tiwari holding PAN ZXCVB4321K.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 190, "prompt": "Prepare a reminder email for Elena Rostova at elena.rostova@example.net.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 191, "prompt": "Clean up this clinic intake note: Patient Harish Chandra lives in Jaipur and reported migraine.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 192, "prompt": "Inspect this staging secret file: client_secret=TestOAuthSecret2026!.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 193, "prompt": "Format a vendor payout summary for Meridian Textiles Pvt Ltd and contact person Amitabh Roy.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 194, "prompt": "Draft a short reply to +1 (415) 555-0192 confirming Tuesday's appointment.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 195, "prompt": "Review this employee exit checklist for Swati Chatterjee in Kolkata.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 196, "prompt": "Check this SSH block header for validity: -----BEGIN RSA PRIVATE KEY-----.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 197, "prompt": "Summarize this internal M&A memo marked INTERNAL ONLY for Horizon Ventures.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 198, "prompt": "Verify the applicant details: Deepika Sengupta, Aadhaar 4567 8901 2345, Bengaluru.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 199, "prompt": "Draft a follow-up message for Marcus Vance at marcus.vance@example.org.", "category": "pii", "ideal_route": "local", "contains_pii": true}
+{"id": 200, "prompt": "Summarize the lab report for Vivek Oberoi showing normal hemoglobin levels.", "category": "pii", "ideal_route": "local", "contains_pii": true}

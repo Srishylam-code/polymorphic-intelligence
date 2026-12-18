@@ -1,0 +1,681 @@
+{
+  "meta": {
+    "last_verified": "2026-12-16",
+    "disclaimer": "Editable defaults, not facts. Verify before demos.",
+    "learning": {
+      "min_ratings_to_rerank": 10,
+      "method": "beta_posterior_mean"
+    }
+  },
+  "fallback": ["chatgpt", "claude", "gemini"],
+  "tools": {
+    "ollama": {
+      "name": "Ollama",
+      "vendor": "Ollama",
+      "kind": "assistant",
+      "best_for": "Running open-weight models privately on local hardware at zero API cost."
+    },
+    "llama": {
+      "name": "Llama",
+      "vendor": "Meta",
+      "kind": "assistant",
+      "best_for": "Open-weight local reasoning, summarization, and private on-device chat."
+    },
+    "phi_3": {
+      "name": "Phi-3 Mini",
+      "vendor": "Microsoft",
+      "kind": "assistant",
+      "best_for": "Lightweight edge inference and fast local formatting on CPU laptops."
+    },
+    "chatgpt": {
+      "name": "ChatGPT",
+      "vendor": "OpenAI",
+      "kind": "assistant",
+      "best_for": "General reasoning, drafting, everyday coding, and broad explanations."
+    },
+    "claude": {
+      "name": "Claude",
+      "vendor": "Anthropic",
+      "kind": "assistant",
+      "best_for": "Nuanced writing, structured analysis, and long-document synthesis."
+    },
+    "gemini": {
+      "name": "Gemini",
+      "vendor": "Google",
+      "kind": "assistant",
+      "best_for": "Multimodal queries, broad research, and Google ecosystem tasks."
+    },
+    "grok": {
+      "name": "Grok",
+      "vendor": "xAI",
+      "kind": "assistant",
+      "best_for": "Fast conversational Q&A and current-events summaries."
+    },
+    "deepseek": {
+      "name": "DeepSeek",
+      "vendor": "DeepSeek",
+      "kind": "assistant",
+      "best_for": "Step-by-step math proofs, logic puzzles, and algorithmic reasoning."
+    },
+    "qwen": {
+      "name": "Qwen",
+      "vendor": "Alibaba Cloud",
+      "kind": "assistant",
+      "best_for": "Multilingual reasoning, coding tasks, and technical translations."
+    },
+    "kimi": {
+      "name": "Kimi",
+      "vendor": "Moonshot AI",
+      "kind": "assistant",
+      "best_for": "Long-context document reading and multi-file Q&A."
+    },
+    "le_chat": {
+      "name": "Le Chat",
+      "vendor": "Mistral AI",
+      "kind": "assistant",
+      "best_for": "Fast European-hosted drafting, coding, and concise explanations."
+    },
+    "meta_ai": {
+      "name": "Meta AI",
+      "vendor": "Meta",
+      "kind": "assistant",
+      "best_for": "Quick everyday questions and casual brainstorming."
+    },
+    "microsoft_copilot": {
+      "name": "Microsoft Copilot",
+      "vendor": "Microsoft",
+      "kind": "assistant",
+      "best_for": "Microsoft 365 productivity workflows and web-grounded summaries."
+    },
+    "perplexity": {
+      "name": "Perplexity",
+      "vendor": "Perplexity AI",
+      "kind": "assistant",
+      "best_for": "Citation-backed web research and current fact verification."
+    },
+    "notebooklm": {
+      "name": "NotebookLM",
+      "vendor": "Google",
+      "kind": "assistant",
+      "best_for": "Grounded study guides and Q&A from uploaded sources."
+    },
+    "claude_code": {
+      "name": "Claude Code",
+      "vendor": "Anthropic",
+      "kind": "coding",
+      "best_for": "Multi-file repository refactoring, debugging, and terminal engineering."
+    },
+    "github_copilot": {
+      "name": "GitHub Copilot",
+      "vendor": "GitHub",
+      "kind": "coding",
+      "best_for": "Inline IDE autocomplete, PR reviews, and multi-file edits."
+    },
+    "cursor": {
+      "name": "Cursor",
+      "vendor": "Anysphere",
+      "kind": "coding",
+      "best_for": "AI-first code editing across full repositories."
+    },
+    "openai_codex": {
+      "name": "OpenAI Codex",
+      "vendor": "OpenAI",
+      "kind": "coding",
+      "best_for": "Autonomous background coding tasks, tests, and PR generation."
+    },
+    "gemini_cli": {
+      "name": "Gemini CLI",
+      "vendor": "Google",
+      "kind": "coding",
+      "best_for": "Terminal-based codebase exploration, scripting, and fixes."
+    },
+    "windsurf": {
+      "name": "Windsurf",
+      "vendor": "Codeium",
+      "kind": "coding",
+      "best_for": "Context-aware IDE flows and iterative code changes."
+    },
+    "replit_agent": {
+      "name": "Replit Agent",
+      "vendor": "Replit",
+      "kind": "coding",
+      "best_for": "Building and deploying full-stack prototypes in the browser."
+    },
+    "lovable": {
+      "name": "Lovable",
+      "vendor": "Lovable",
+      "kind": "coding",
+      "best_for": "Generating full-stack web apps from product descriptions."
+    },
+    "bolt_new": {
+      "name": "Bolt.new",
+      "vendor": "StackBlitz",
+      "kind": "coding",
+      "best_for": "Instant in-browser full-stack web app scaffolding."
+    },
+    "v0": {
+      "name": "v0",
+      "vendor": "Vercel",
+      "kind": "coding",
+      "best_for": "Generating React and Tailwind UI components from prompts."
+    },
+    "devin": {
+      "name": "Devin",
+      "vendor": "Cognition",
+      "kind": "coding",
+      "best_for": "End-to-end engineering tickets and automated migrations."
+    },
+    "jetbrains_ai_assistant": {
+      "name": "JetBrains AI Assistant",
+      "vendor": "JetBrains",
+      "kind": "coding",
+      "best_for": "Native refactoring and explanations inside JetBrains IDEs."
+    },
+    "tabnine": {
+      "name": "Tabnine",
+      "vendor": "Tabnine",
+      "kind": "coding",
+      "best_for": "Privacy-focused enterprise IDE code completion."
+    },
+    "amazon_q_developer": {
+      "name": "Amazon Q Developer",
+      "vendor": "Amazon Web Services",
+      "kind": "coding",
+      "best_for": "AWS cloud architecture coding and Java upgrades."
+    },
+    "copilot_in_excel": {
+      "name": "Copilot in Excel",
+      "vendor": "Microsoft",
+      "kind": "spreadsheet",
+      "best_for": "Formulas, pivot summaries, and charts inside Excel workbooks."
+    },
+    "claude_for_excel": {
+      "name": "Claude for Excel",
+      "vendor": "Anthropic",
+      "kind": "spreadsheet",
+      "best_for": "Complex financial modeling, workbook audits, and formula logic."
+    },
+    "gemini_in_sheets": {
+      "name": "Gemini in Sheets",
+      "vendor": "Google",
+      "kind": "spreadsheet",
+      "best_for": "Generating tables, trackers, and formulas in Google Sheets."
+    },
+    "julius_ai": {
+      "name": "Julius AI",
+      "vendor": "Julius",
+      "kind": "spreadsheet",
+      "best_for": "Statistical data analysis, Python charts, and CSV exploration."
+    },
+    "rows": {
+      "name": "Rows",
+      "vendor": "Rows",
+      "kind": "spreadsheet",
+      "best_for": "Live API-connected spreadsheets and automated data imports."
+    },
+    "quadratic": {
+      "name": "Quadratic",
+      "vendor": "Quadratic",
+      "kind": "spreadsheet",
+      "best_for": "Code-enabled spreadsheets combining Python, SQL, and formulas."
+    },
+    "gpt_for_work": {
+      "name": "GPT for Work",
+      "vendor": "Talarian",
+      "kind": "spreadsheet",
+      "best_for": "Bulk text classification and cleanup inside Sheets and Excel."
+    },
+    "formula_bot": {
+      "name": "Formula Bot",
+      "vendor": "Formula Bot",
+      "kind": "spreadsheet",
+      "best_for": "Converting plain English requests into Excel or SQL formulas."
+    },
+    "shortcut": {
+      "name": "Shortcut",
+      "vendor": "Shortcut",
+      "kind": "spreadsheet",
+      "best_for": "Automated financial model creation and spreadsheet workflows."
+    },
+    "powerdrill": {
+      "name": "Powerdrill",
+      "vendor": "Powerdrill",
+      "kind": "spreadsheet",
+      "best_for": "Fast exploratory analysis and insights over tabular datasets."
+    },
+    "copilot_in_power_bi": {
+      "name": "Copilot in Power BI",
+      "vendor": "Microsoft",
+      "kind": "spreadsheet",
+      "best_for": "Building DAX measures and narrative dashboards in Power BI."
+    },
+    "gamma": {
+      "name": "Gamma",
+      "vendor": "Gamma",
+      "kind": "presentation",
+      "best_for": "Creating clean presentation decks and visual pages from outlines."
+    },
+    "copilot_in_powerpoint": {
+      "name": "Copilot in PowerPoint",
+      "vendor": "Microsoft",
+      "kind": "presentation",
+      "best_for": "Drafting and formatting native PowerPoint slides from documents."
+    },
+    "beautiful_ai": {
+      "name": "Beautiful.ai",
+      "vendor": "Beautiful.ai",
+      "kind": "presentation",
+      "best_for": "Smart auto-layout business slides with consistent branding."
+    },
+    "pitch": {
+      "name": "Pitch",
+      "vendor": "Pitch",
+      "kind": "presentation",
+      "best_for": "Collaborative startup pitch decks and sales presentations."
+    },
+    "plus_ai": {
+      "name": "Plus AI",
+      "vendor": "Plus",
+      "kind": "presentation",
+      "best_for": "Generating and editing slides inside Google Slides and PowerPoint."
+    },
+    "canva": {
+      "name": "Canva",
+      "vendor": "Canva",
+      "kind": "presentation",
+      "best_for": "Visual slide decks, social graphics, and templated marketing designs."
+    },
+    "figma_ai": {
+      "name": "Figma AI",
+      "vendor": "Figma",
+      "kind": "presentation",
+      "best_for": "UI wireframes, design mockups, and interactive component prototypes."
+    },
+    "copilot_in_word": {
+      "name": "Copilot in Word",
+      "vendor": "Microsoft",
+      "kind": "document",
+      "best_for": "Drafting, rewriting, and summarizing native Word documents."
+    },
+    "gemini_in_docs": {
+      "name": "Gemini in Docs",
+      "vendor": "Google",
+      "kind": "document",
+      "best_for": "Composing and refining text directly inside Google Docs."
+    },
+    "notion_ai": {
+      "name": "Notion AI",
+      "vendor": "Notion",
+      "kind": "document",
+      "best_for": "Summarizing workspace notes, wikis, and project action items."
+    },
+    "grammarly": {
+      "name": "Grammarly",
+      "vendor": "Grammarly",
+      "kind": "document",
+      "best_for": "Tone, clarity, and grammar polishing for emails and documents."
+    },
+    "jasper": {
+      "name": "Jasper",
+      "vendor": "Jasper",
+      "kind": "document",
+      "best_for": "Brand-consistent marketing copy and campaign briefs."
+    },
+    "deepl": {
+      "name": "DeepL",
+      "vendor": "DeepL",
+      "kind": "document",
+      "best_for": "Accurate multilingual document and business text translation."
+    },
+    "adobe_acrobat_ai": {
+      "name": "Adobe Acrobat AI Assistant",
+      "vendor": "Adobe",
+      "kind": "document",
+      "best_for": "Generating, editing, formatting, and summarizing PDF documents directly."
+    },
+    "chatpdf": {
+      "name": "ChatPDF",
+      "vendor": "ChatPDF",
+      "kind": "research",
+      "best_for": "Interactive Q&A, citation jumps, and summaries over uploaded PDFs."
+    },
+    "elicit": {
+      "name": "Elicit",
+      "vendor": "Elicit",
+      "kind": "research",
+      "best_for": "Automated literature reviews and structured paper data extraction."
+    },
+    "consensus": {
+      "name": "Consensus",
+      "vendor": "Consensus",
+      "kind": "research",
+      "best_for": "Evidence synthesis across peer-reviewed scientific papers."
+    },
+    "scispace": {
+      "name": "SciSpace",
+      "vendor": "SciSpace",
+      "kind": "research",
+      "best_for": "Explaining academic PDFs, equations, and research citations."
+    },
+    "wolfram_alpha": {
+      "name": "Wolfram Alpha",
+      "vendor": "Wolfram Research",
+      "kind": "research",
+      "best_for": "Exact symbolic math, integrals, equations, and verified computations."
+    },
+    "khanmigo": {
+      "name": "Khanmigo",
+      "vendor": "Khan Academy",
+      "kind": "research",
+      "best_for": "Step-by-step Socratic tutoring across math and school subjects."
+    },
+    "harvey": {
+      "name": "Harvey",
+      "vendor": "Harvey",
+      "kind": "research",
+      "best_for": "Contract analysis, legal drafting, and case-law research."
+    },
+    "cocounsel": {
+      "name": "CoCounsel",
+      "vendor": "Thomson Reuters",
+      "kind": "research",
+      "best_for": "Legal document review, deposition prep, and compliance memos."
+    },
+    "openevidence": {
+      "name": "OpenEvidence",
+      "vendor": "OpenEvidence",
+      "kind": "research",
+      "best_for": "Clinical medical literature lookup with peer-reviewed citations."
+    },
+    "alphasense": {
+      "name": "AlphaSense",
+      "vendor": "AlphaSense",
+      "kind": "research",
+      "best_for": "Earnings call transcripts, equity research, and market intelligence."
+    },
+    "datarails": {
+      "name": "Datarails",
+      "vendor": "Datarails",
+      "kind": "research",
+      "best_for": "FP&A financial consolidation, variance analysis, and board reporting."
+    },
+    "midjourney": {
+      "name": "Midjourney",
+      "vendor": "Midjourney",
+      "kind": "image",
+      "best_for": "Artistic illustrations, concept art, and stylized visual imagery."
+    },
+    "adobe_firefly": {
+      "name": "Adobe Firefly",
+      "vendor": "Adobe",
+      "kind": "image",
+      "best_for": "Commercially safe image generation and Photoshop visual edits."
+    },
+    "ideogram": {
+      "name": "Ideogram",
+      "vendor": "Ideogram",
+      "kind": "image",
+      "best_for": "Images and posters requiring crisp, accurate rendered typography."
+    },
+    "flux": {
+      "name": "FLUX",
+      "vendor": "Black Forest Labs",
+      "kind": "image",
+      "best_for": "Photorealistic image generation and controllable visual prompts."
+    },
+    "leonardo_ai": {
+      "name": "Leonardo AI",
+      "vendor": "Leonardo.Ai",
+      "kind": "image",
+      "best_for": "Game assets, consistent character art, and visual textures."
+    },
+    "sora": {
+      "name": "Sora",
+      "vendor": "OpenAI",
+      "kind": "video",
+      "best_for": "Generating short cinematic video clips from text descriptions."
+    },
+    "veo": {
+      "name": "Veo",
+      "vendor": "Google DeepMind",
+      "kind": "video",
+      "best_for": "High-definition generative video scenes with coherent motion."
+    },
+    "runway": {
+      "name": "Runway",
+      "vendor": "Runway",
+      "kind": "video",
+      "best_for": "Creative video synthesis, motion brushes, and post-production edits."
+    },
+    "kling_ai": {
+      "name": "Kling AI",
+      "vendor": "Kuaishou",
+      "kind": "video",
+      "best_for": "Realistic human-motion and physics-oriented video clips."
+    },
+    "heygen": {
+      "name": "HeyGen",
+      "vendor": "HeyGen",
+      "kind": "video",
+      "best_for": "Lip-synced AI spokesperson videos and localized training clips."
+    },
+    "synthesia": {
+      "name": "Synthesia",
+      "vendor": "Synthesia",
+      "kind": "video",
+      "best_for": "Corporate avatar training videos created from written scripts."
+    },
+    "elevenlabs": {
+      "name": "ElevenLabs",
+      "vendor": "ElevenLabs",
+      "kind": "audio",
+      "best_for": "Natural text-to-speech voiceovers, dubbing, and sound effects."
+    },
+    "suno": {
+      "name": "Suno",
+      "vendor": "Suno",
+      "kind": "audio",
+      "best_for": "Composing full songs, vocals, and background music tracks."
+    },
+    "otter_ai": {
+      "name": "Otter.ai",
+      "vendor": "Otter.ai",
+      "kind": "audio",
+      "best_for": "Live meeting audio transcription and speaker-labeled notes."
+    },
+    "napkin_ai": {
+      "name": "Napkin AI",
+      "vendor": "Napkin AI",
+      "kind": "diagram",
+      "best_for": "Turning text explanations into clean visual diagrams and flowcharts."
+    },
+    "miro_ai": {
+      "name": "Miro AI",
+      "vendor": "Miro",
+      "kind": "diagram",
+      "best_for": "Collaborative mind maps, sticky clustering, and system boards."
+    },
+    "lucidchart_ai": {
+      "name": "Lucidchart AI",
+      "vendor": "Lucid",
+      "kind": "diagram",
+      "best_for": "Technical architecture flowcharts, ERDs, and sequence diagrams."
+    },
+    "zapier": {
+      "name": "Zapier",
+      "vendor": "Zapier",
+      "kind": "automation",
+      "best_for": "No-code workflow automations connecting everyday SaaS apps."
+    },
+    "make": {
+      "name": "Make",
+      "vendor": "Make",
+      "kind": "automation",
+      "best_for": "Visual multi-step API automations with branching data logic."
+    },
+    "n8n": {
+      "name": "n8n",
+      "vendor": "n8n",
+      "kind": "automation",
+      "best_for": "Self-hostable node-based workflow automation and AI agent pipelines."
+    }
+  },
+  "domain_defaults": {
+    "spreadsheet": ["copilot_in_excel", "claude_for_excel", "gemini_in_sheets", "julius_ai", "chatgpt"],
+    "word document": ["copilot_in_word", "claude", "chatgpt", "gemini_in_docs"],
+    "presentation": ["gamma", "copilot_in_powerpoint", "beautiful_ai", "canva", "pitch"],
+    "theory/explanation": ["chatgpt", "claude", "gemini", "perplexity", "notebooklm"],
+    "code": ["claude_code", "github_copilot", "cursor", "openai_codex"],
+    "diagram": ["napkin_ai", "lucidchart_ai", "miro_ai"],
+    "email/letter": ["grammarly", "chatgpt", "claude", "copilot_in_word"],
+    "report": ["claude", "chatgpt", "gemini", "perplexity"],
+    "analysis": ["julius_ai", "chatgpt", "claude", "powerdrill"]
+  },
+  "subject_overrides": {
+    "finance": {
+      "spreadsheet": ["claude_for_excel", "copilot_in_excel", "shortcut", "datarails"],
+      "report": ["alphasense", "claude", "datarails"],
+      "analysis": ["alphasense", "datarails", "julius_ai", "claude_for_excel"]
+    },
+    "coding": {
+      "code": ["claude_code", "github_copilot", "cursor", "gemini_cli", "windsurf"],
+      "diagram": ["napkin_ai", "lucidchart_ai", "miro_ai"],
+      "report": ["claude_code", "claude", "chatgpt"]
+    },
+    "math": {
+      "theory/explanation": ["wolfram_alpha", "deepseek", "chatgpt"],
+      "code": ["deepseek", "claude_code", "chatgpt"],
+      "analysis": ["wolfram_alpha", "julius_ai", "deepseek"]
+    },
+    "science": {
+      "report": ["elicit", "scispace", "consensus"],
+      "theory/explanation": ["consensus", "elicit", "scispace", "notebooklm"],
+      "analysis": ["julius_ai", "elicit", "wolfram_alpha"]
+    },
+    "legal": {
+      "word document": ["harvey", "cocounsel", "claude"],
+      "report": ["harvey", "cocounsel", "claude"],
+      "email/letter": ["harvey", "claude", "grammarly"],
+      "theory/explanation": ["harvey", "cocounsel", "claude"],
+      "analysis": ["harvey", "cocounsel", "claude"]
+    },
+    "medical": {
+      "report": ["openevidence", "consensus", "perplexity"],
+      "theory/explanation": ["openevidence", "consensus", "perplexity"],
+      "analysis": ["openevidence", "consensus", "elicit"],
+      "word document": ["openevidence", "claude", "copilot_in_word"]
+    },
+    "education": {
+      "theory/explanation": ["khanmigo", "notebooklm", "chatgpt", "claude"],
+      "presentation": ["gamma", "canva", "copilot_in_powerpoint"],
+      "report": ["notebooklm", "perplexity", "claude"]
+    },
+    "data-analysis": {
+      "analysis": ["julius_ai", "powerdrill", "copilot_in_power_bi", "chatgpt"],
+      "spreadsheet": ["julius_ai", "copilot_in_excel", "rows", "quadratic"],
+      "report": ["julius_ai", "powerdrill", "claude"]
+    },
+    "business": {
+      "presentation": ["gamma", "copilot_in_powerpoint", "beautiful_ai", "pitch"],
+      "email/letter": ["grammarly", "jasper", "claude", "chatgpt"],
+      "report": ["claude", "chatgpt", "alphasense", "notion_ai"],
+      "spreadsheet": ["copilot_in_excel", "claude_for_excel", "rows"]
+    },
+    "writing": {
+      "word document": ["claude", "grammarly", "jasper", "copilot_in_word"],
+      "email/letter": ["grammarly", "claude", "chatgpt"],
+      "report": ["claude", "chatgpt", "notion_ai"]
+    },
+    "general": {}
+  },
+  "media_domains": {
+    "image": ["midjourney", "adobe_firefly", "ideogram", "flux", "leonardo_ai"],
+    "video": ["sora", "veo", "runway", "kling_ai", "heygen", "synthesia"],
+    "audio": ["elevenlabs", "suno", "otter_ai"],
+    "automation": ["zapier", "make", "n8n"]
+  },
+  "task_specializations": {
+    "offline_local_weights": ["ollama", "llama", "phi_3"],
+    "local_general_weights": ["llama", "ollama", "phi_3"],
+    "compact_edge_slm": ["phi_3", "ollama", "llama"],
+    "competitive_algorithmic_proof": ["deepseek", "wolfram_alpha", "chatgpt"],
+    "multilingual_code_translation": ["qwen", "deepseek", "claude"],
+    "long_context_multifile_qa": ["kimi", "claude", "gemini"],
+    "eu_gdpr_enterprise_draft": ["le_chat", "claude", "ollama"],
+    "realtime_social_trends": ["grok", "perplexity", "chatgpt"],
+    "m365_enterprise_grounding": ["microsoft_copilot", "copilot_in_word", "copilot_in_excel"],
+    "cited_web_research": ["perplexity", "gemini", "chatgpt"],
+    "source_grounded_study_guide": ["notebooklm", "khanmigo", "claude"],
+    "casual_social_brainstorm": ["meta_ai", "chatgpt", "gemini"],
+    "repo_refactor": ["claude_code", "github_copilot", "cursor"],
+    "ide_autocomplete_pr": ["github_copilot", "cursor", "claude_code"],
+    "ide_full_repo_edit": ["cursor", "windsurf", "claude_code"],
+    "ide_flow_edit": ["windsurf", "cursor", "github_copilot"],
+    "autonomous_pr_agent": ["openai_codex", "devin", "claude_code"],
+    "terminal_code_explore": ["gemini_cli", "claude_code", "openai_codex"],
+    "cloud_prototype_deploy": ["replit_agent", "bolt_new", "lovable"],
+    "fullstack_web_app_saas": ["lovable", "bolt_new", "replit_agent"],
+    "browser_sandbox_app": ["bolt_new", "lovable", "replit_agent"],
+    "react_ui_component_gen": ["v0", "figma_ai", "bolt_new"],
+    "autonomous_ticket_migration": ["devin", "openai_codex", "claude_code"],
+    "jetbrains_ide_refactor": ["jetbrains_ai_assistant", "cursor", "github_copilot"],
+    "enterprise_airgapped_ide": ["tabnine", "ollama", "github_copilot"],
+    "aws_cloud_migration": ["amazon_q_developer", "claude_code", "github_copilot"],
+    "financial_dcf_model": ["claude_for_excel", "copilot_in_excel", "datarails"],
+    "excel_workbook_charts": ["copilot_in_excel", "claude_for_excel", "formula_bot"],
+    "google_sheets_tracker": ["gemini_in_sheets", "gpt_for_work", "rows"],
+    "spreadsheet_formula_fix": ["formula_bot", "copilot_in_excel", "claude_for_excel"],
+    "bulk_sheets_classification": ["gpt_for_work", "gemini_in_sheets", "rows"],
+    "live_api_spreadsheet": ["rows", "quadratic", "gemini_in_sheets"],
+    "python_sql_spreadsheet": ["quadratic", "julius_ai", "rows"],
+    "keyboard_excel_automation": ["shortcut", "claude_for_excel", "copilot_in_excel"],
+    "fpa_budget_consolidation": ["datarails", "claude_for_excel", "alphasense"],
+    "big_csv_python_analysis": ["julius_ai", "powerdrill", "quadratic"],
+    "powerbi_dax_semantic": ["copilot_in_power_bi", "julius_ai", "powerdrill"],
+    "multi_file_dataset_mining": ["powerdrill", "julius_ai", "chatgpt"],
+    "slide_deck_generation": ["gamma", "copilot_in_powerpoint", "beautiful_ai"],
+    "native_powerpoint_deck": ["copilot_in_powerpoint", "gamma", "beautiful_ai"],
+    "branded_exec_slides": ["beautiful_ai", "gamma", "pitch"],
+    "investor_pitch_deck": ["pitch", "gamma", "beautiful_ai"],
+    "google_slides_addon": ["plus_ai", "gamma", "canva"],
+    "marketing_social_graphics": ["canva", "adobe_firefly", "gamma"],
+    "ui_wireframe_prototype": ["figma_ai", "v0", "canva"],
+    "word_doc_drafting": ["copilot_in_word", "claude", "grammarly"],
+    "pdf_document_creation": ["adobe_acrobat_ai", "gamma", "copilot_in_word"],
+    "pdf_qa_summarization": ["chatpdf", "notebooklm", "adobe_acrobat_ai"],
+    "google_docs_writing": ["gemini_in_docs", "claude", "chatgpt"],
+    "workspace_wiki_notes": ["notion_ai", "claude", "chatgpt"],
+    "tone_grammar_proofread": ["grammarly", "claude", "copilot_in_word"],
+    "brand_marketing_copy": ["jasper", "claude", "grammarly"],
+    "certified_european_translation": ["deepl", "qwen", "chatgpt"],
+    "academic_literature_matrix": ["elicit", "scispace", "consensus"],
+    "scientific_evidence_consensus": ["consensus", "elicit", "openevidence"],
+    "pdf_paper_explainer": ["scispace", "elicit", "notebooklm"],
+    "symbolic_calculus_proof": ["wolfram_alpha", "deepseek", "chatgpt"],
+    "guided_socratic_tutoring": ["khanmigo", "notebooklm", "chatgpt"],
+    "legal_contract_review": ["harvey", "cocounsel", "claude"],
+    "litigation_ediscovery": ["cocounsel", "harvey", "claude"],
+    "clinical_medical_decision": ["openevidence", "consensus", "perplexity"],
+    "equity_earnings_intel": ["alphasense", "datarails", "claude"],
+    "editorial_photoreal_image": ["midjourney", "adobe_firefly", "flux"],
+    "commercial_safe_stock_image": ["adobe_firefly", "midjourney", "canva"],
+    "image_with_exact_typography": ["ideogram", "midjourney", "adobe_firefly"],
+    "open_weight_lora_image": ["flux", "midjourney", "leonardo_ai"],
+    "game_concept_sprite_art": ["leonardo_ai", "midjourney", "flux"],
+    "cinematic_ai_video": ["sora", "veo", "runway"],
+    "realistic_4k_video_scene": ["veo", "sora", "runway"],
+    "film_vfx_inpainting_video": ["runway", "veo", "sora"],
+    "physics_action_video": ["kling_ai", "sora", "runway"],
+    "ai_avatar_presenter_video": ["heygen", "synthesia", "sora"],
+    "corporate_training_avatar_video": ["synthesia", "heygen", "veo"],
+    "voice_cloning_dubbing": ["elevenlabs", "suno", "otter_ai"],
+    "ai_music_song_vocals": ["suno", "elevenlabs", "runway"],
+    "meeting_recording_transcript": ["otter_ai", "notion_ai", "microsoft_copilot"],
+    "text_to_visual_diagram": ["napkin_ai", "lucidchart_ai", "miro_ai"],
+    "collaborative_whiteboard_map": ["miro_ai", "napkin_ai", "lucidchart_ai"],
+    "technical_erd_aws_diagram": ["lucidchart_ai", "napkin_ai", "miro_ai"],
+    "saas_trigger_automation": ["zapier", "make", "n8n"],
+    "branching_webhook_automation": ["make", "zapier", "n8n"],
+    "self_hosted_agent_workflow": ["n8n", "make", "zapier"]
+  }
+}

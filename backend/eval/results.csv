@@ -1,0 +1,6 @@
+system,cost_saved_pct,total_cost_inr,avg_latency_ms,p95_latency_ms,routing_accuracy_pct,quality_score_avg,quality_parity_pct,privacy_leak_rate_pct,fallback_rate_pct
+always-cloud,0.0,0.5386,2809.5,7235.6,20.0,4.9,100.0,100.0,0.0
+always-local,100.0,0.0,28222.6,88155.0,80.0,4.0,81.6,0.0,0.0
+random,59.9,0.2159,18241.4,68719.6,60.0,4.4,89.8,0.0,0.0
+static-threshold,63.6,0.1961,20107.7,68719.6,90.0,4.4,89.8,0.0,0.0
+polymorphic-intelligence,57.2,0.2306,20272.5,68719.6,80.0,4.7,95.9,0.0,10.0

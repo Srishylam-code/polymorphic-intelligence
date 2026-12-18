@@ -1,0 +1,899 @@
+/* ==========================================================================
+   POLYMORPHIC INTELLIGENCE — EDITORIAL BRUTALISM
+   Step 1: Design Tokens, Typography Scale, Flat Rules & Global Base Styles
+   ========================================================================== */
+
+:root {
+  /* Section 7: Colour Tokens */
+  --paper: #F1EFE8;
+  --ink: #0B0B0B;
+  --accent: #FF4B1F;
+  --local: #16A34A;
+  --sensitive: #F5A400;
+  --cloud: #2F3BFF;
+
+  /* Contrast-verified text colours on flat route fills (WCAG AA >= 4.5:1) */
+  --local-on-fill: #0B0B0B;
+  --sensitive-on-fill: #0B0B0B;
+  --cloud-on-fill: #F1EFE8;
+
+  /* Section 6: Two-Family Font Tokens (Sans + Mono only) */
+  --font-sans: "Archivo", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Section 6: Fluid Type Scale */
+  --type-display: clamp(3rem, 8.2vw, 9rem);       /* ~48px -> 144px */
+  --type-heading: clamp(2rem, 4.4vw, 4.5rem);     /* 32px -> 72px */
+  --type-body: clamp(1.125rem, 1.25vw, 1.25rem);  /* 18px -> 20px */
+  --type-label: clamp(0.75rem, 0.85vw, 0.875rem); /* 12px -> 14px */
+  --type-numeral: clamp(3.5rem, 5.8vw, 6rem);     /* 56px -> 96px */
+
+  /* Section 5: Grid & Spacing Scale */
+  --container-max: 1280px;
+  --gutter-mobile: 24px;
+  --gutter-desktop: 40px;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-5: 40px;
+  --space-8: 64px;
+  --space-12: 96px;
+  --space-20: 160px;
+
+  /* Rules */
+  --rule-thin: 1px solid var(--ink);
+  --rule-heavy: 2px solid var(--ink);
+}
+
+/* Global Brutalist Shell Reset */
+.eb-shell,
+.eb-shell *,
+.eb-shell *::before,
+.eb-shell *::after {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}
+
+.eb-shell {
+  min-height: 100vh;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--type-body);
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.eb-shell .eb-mono {
+  font-family: var(--font-mono);
+}
+
+.eb-shell .eb-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-left: var(--gutter-desktop);
+  padding-right: var(--gutter-desktop);
+}
+
+/* Section 5 & 9: Section Wrapper + § Label */
+.eb-section {
+  border-top: var(--rule-heavy);
+  padding-top: var(--space-12);
+  padding-bottom: var(--space-12);
+}
+
+.eb-section-label {
+  display: inline-block;
+  margin-bottom: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--type-label);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.eb-section-heading {
+  margin: 0 0 var(--space-3);
+  font-family: var(--font-sans);
+  font-size: var(--type-heading);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.eb-body {
+  margin: 0;
+  max-width: 60ch;
+  font-family: var(--font-sans);
+  font-size: var(--type-body);
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+/* Shared 12-column zero-gutter grid */
+.eb-grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 0;
+  border-top: var(--rule-thin);
+  border-left: var(--rule-thin);
+}
+
+/* Shared brutalist buttons (Section 9) */
+.eb-btn-primary {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 16px 24px;
+  border: var(--rule-thin);
+  background-color: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-mono);
+  font-size: var(--type-label);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.eb-btn-primary:hover {
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+.eb-btn-secondary {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 16px 24px;
+  border: var(--rule-thin);
+  background-color: transparent;
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: var(--type-label);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.eb-btn-secondary:hover {
+  background-color: var(--ink);
+  color: var(--paper);
+}
+
+/* Section 10 & 12: Accessible 3px accent focus outline & skip link */
+.eb-shell {
+  overflow-x: clip;
+}
+
+.eb-skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 60;
+  padding: 12px 16px;
+  background-color: var(--ink);
+  color: var(--paper);
+  border: var(--rule-thin);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.eb-skip-link:focus {
+  left: 16px;
+  top: 12px;
+}
+
+.eb-section,
+.eb-footer {
+  scroll-margin-top: 84px;
+}
+
+.eb-shell :focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 699px) {
+  .eb-shell .eb-container {
+    padding-left: var(--gutter-mobile);
+    padding-right: var(--gutter-mobile);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .eb-shell *,
+  .eb-shell *::before,
+  .eb-shell *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ==========================================================================
+   Step 2: Navigation & Hero
+   ========================================================================== */
+
+/* 8.1 Sticky Navigation (Solid Paper, 1px Bottom Rule, Zero Blur) */
+.eb-nav {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  width: 100%;
+  background-color: var(--paper);
+  border-bottom: var(--rule-thin);
+}
+
+.eb-nav-inner {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+  padding-bottom: var(--space-2);
+}
+
+.eb-wordmark {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--font-sans);
+  font-size: clamp(0.875rem, 1.15vw, 1.05rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.eb-nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.eb-nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--space-1);
+  font-family: var(--font-mono);
+  font-size: var(--type-label);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink);
+  border-bottom: 2px solid transparent;
+}
+
+.eb-nav-link:hover {
+  border-bottom-color: var(--accent);
+}
+
+.eb-nav-cta {
+  padding: 12px 20px;
+}
+
+/* 8.2 Hero */
+.eb-hero {
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-12);
+}
+
+.eb-hero-strip {
+  padding-bottom: var(--space-2);
+  margin-bottom: var(--space-5);
+  border-bottom: var(--rule-thin);
+  font-size: var(--type-label);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.eb-hero-title {
+  margin: 0 0 var(--space-8);
+  font-family: var(--font-sans);
+  font-size: var(--type-display);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+
+.eb-hero-line {
+  display: block;
+}
+
+.eb-hero-key {
+  color: var(--ink);
+}
+
+.eb-hero-dot {
+  color: var(--accent);
+}
+
+.eb-hero-row {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  border-top: var(--rule-heavy);
+  border-bottom: var(--rule-thin);
+}
+
+.eb-hero-col-left {
+  grid-column: span 7;
+  padding: var(--space-5) var(--space-5) var(--space-5) 0;
+  border-right: var(--rule-thin);
+}
+
+.eb-hero-col-right {
+  grid-column: span 5;
+  padding: var(--space-5) 0 var(--space-5) var(--space-5);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.eb-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+@media (max-width: 1099px) and (min-width: 700px) {
+  .eb-section {
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-8);
+  }
+
+  .eb-hero-title {
+    font-size: clamp(4.5rem, 9vw, 6rem);
+  }
+}
+
+@media (max-width: 699px) {
+  .eb-section {
+    padding-top: var(--space-5);
+    padding-bottom: var(--space-5);
+  }
+
+  .eb-nav-link {
+    display: none;
+  }
+
+  .eb-wordmark {
+    font-size: 0.78rem;
+    letter-spacing: 0.03em;
+  }
+
+  .eb-nav-cta {
+    padding: 10px 14px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .eb-hero {
+    padding-top: var(--space-5);
+    padding-bottom: var(--space-8);
+  }
+
+  .eb-hero-title {
+    font-size: clamp(2.5rem, 11.4vw, 3.1rem);
+    margin-bottom: var(--space-5);
+  }
+
+  .eb-stat-numeral {
+    font-size: clamp(2.85rem, 12vw, 3.75rem);
+  }
+
+  .eb-hero-col-left,
+  .eb-hero-col-right {
+    grid-column: span 12;
+    padding: var(--space-3) 0;
+    border-right: none;
+  }
+
+  .eb-hero-col-left {
+    border-bottom: var(--rule-thin);
+  }
+
+  .eb-hero-col-right {
+    justify-content: flex-start;
+  }
+}
+
+/* ==========================================================================
+   Step 3: Decision Ledger & Reusable Gauge Component
+   ========================================================================== */
+
+.eb-ledger {
+  margin-top: var(--space-5);
+  border-top: var(--rule-thin);
+  border-left: var(--rule-thin);
+}
+
+.eb-ledger-head,
+.eb-ledger-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1.35fr) minmax(240px, 1.1fr) minmax(200px, 0.9fr);
+}
+
+.eb-ledger-cell {
+  padding: var(--space-3);
+  border-right: var(--rule-thin);
+  border-bottom: var(--rule-thin);
+  display: flex;
+  align-items: center;
+}
+
+.eb-ledger-head .eb-ledger-cell {
+  padding-top: var(--space-2);
+  padding-bottom: var(--space-2);
+  font-size: var(--type-label);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background-color: var(--paper);
+}
+
+.eb-ledger-prompt {
+  font-size: clamp(1.125rem, 1.35vw, 1.35rem);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--ink);
+}
+
+.eb-ledger-reason {
+  font-size: var(--type-body);
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.eb-ledger-dest {
+  justify-content: flex-start;
+}
+
+/* Route Tag (Flat rectangle, mono uppercase 12px, flat route colour + contrast text) */
+.eb-route-tag {
+  display: inline-block;
+  padding: 8px 12px;
+  border: var(--rule-thin);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+.eb-route-tag.is-local {
+  background-color: var(--local);
+  color: var(--local-on-fill);
+}
+
+.eb-route-tag.is-sensitive {
+  background-color: var(--sensitive);
+  color: var(--sensitive-on-fill);
+}
+
+.eb-route-tag.is-cloud {
+  background-color: var(--cloud);
+  color: var(--cloud-on-fill);
+}
+
+/* Reusable Gauge Component (6px ink bar, 2px cutoff line, 14px square marker) */
+.eb-gauge {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.eb-gauge-track {
+  position: relative;
+  width: 100%;
+  height: 6px;
+  background-color: var(--ink);
+}
+
+.eb-gauge-cutoff {
+  position: absolute;
+  top: -7px;
+  bottom: -7px;
+  width: 2px;
+  background-color: var(--ink);
+  transform: translateX(-1px);
+  z-index: 2;
+}
+
+.eb-gauge-marker {
+  position: absolute;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  border: var(--rule-thin);
+  transform: translate(-50%, -50%);
+  transition: left 400ms linear;
+  z-index: 3;
+}
+
+.eb-gauge-marker.is-local {
+  background-color: var(--local);
+}
+
+.eb-gauge-marker.is-sensitive {
+  background-color: var(--sensitive);
+}
+
+.eb-gauge-marker.is-cloud {
+  background-color: var(--cloud);
+}
+
+.eb-gauge-readout {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+@media (max-width: 1099px) and (min-width: 700px) {
+  .eb-ledger-head {
+    display: none;
+  }
+
+  .eb-ledger-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 699px) {
+  .eb-ledger-head {
+    display: none;
+  }
+
+  .eb-ledger-row {
+    grid-template-columns: 1fr;
+  }
+
+  .eb-ledger-cell {
+    padding: var(--space-2);
+  }
+}
+
+/* ==========================================================================
+   Step 4: Five-Column "How a prompt travels" Technical Manual Grid
+   ========================================================================== */
+
+.eb-section-subtitle {
+  margin-bottom: var(--space-5);
+}
+
+.eb-stages-grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  border-top: var(--rule-thin);
+  border-left: var(--rule-thin);
+}
+
+.eb-stage-cell {
+  display: flex;
+  flex-direction: column;
+  border-right: var(--rule-thin);
+  border-bottom: var(--rule-thin);
+  padding: var(--space-3);
+  background-color: var(--paper);
+}
+
+.eb-stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: var(--space-2);
+  margin-bottom: var(--space-3);
+  border-bottom: var(--rule-thin);
+}
+
+.eb-stage-fig,
+.eb-stage-arrow {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.eb-stage-arrow {
+  font-weight: 700;
+}
+
+.eb-stage-name {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-sans);
+  font-size: clamp(1.75rem, 2.2vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.eb-stage-body {
+  margin: 0 0 var(--space-5);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.eb-stage-spec {
+  margin-top: auto;
+  padding-top: var(--space-2);
+  border-top: var(--rule-thin);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+/* Tablet 700–1099px: 3 + 2 flush shared-border grid */
+@media (max-width: 1099px) and (min-width: 700px) {
+  .eb-stages-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .eb-stage-cell:nth-child(-n + 3) {
+    grid-column: span 2;
+  }
+
+  .eb-stage-cell:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
+
+/* Mobile < 700px: single-column vertical stack */
+@media (max-width: 699px) {
+  .eb-stages-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   Step 5: Trust Grid, Results Grid (with PRELIMINARY tags), & Footer
+   ========================================================================== */
+
+/* 8.5 Built to be trusted (4 ruled cells, instant ink inversion on hover) */
+.eb-trust-grid {
+  margin-top: var(--space-5);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: var(--rule-thin);
+  border-left: var(--rule-thin);
+}
+
+.eb-trust-cell {
+  border-right: var(--rule-thin);
+  border-bottom: var(--rule-thin);
+  padding: var(--space-5) var(--space-3);
+  background-color: var(--paper);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.eb-trust-index {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.eb-trust-title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: clamp(1.25rem, 1.6vw, 1.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.eb-trust-body {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.eb-trust-cell:hover,
+.eb-trust-cell:hover .eb-trust-index,
+.eb-trust-cell:hover .eb-trust-title,
+.eb-trust-cell:hover .eb-trust-body {
+  background-color: var(--ink);
+  color: var(--paper);
+}
+
+/* 8.6 Early results */
+.eb-results-disclaimer {
+  margin-bottom: var(--space-5);
+  font-weight: 500;
+}
+
+.eb-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: var(--rule-thin);
+  border-left: var(--rule-thin);
+}
+
+.eb-stat-cell {
+  border-right: var(--rule-thin);
+  border-bottom: var(--rule-thin);
+  padding: var(--space-3);
+  background-color: var(--paper);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.eb-stat-top {
+  display: flex;
+  justify-content: flex-end;
+  min-height: 26px;
+}
+
+.eb-prelim-tag {
+  display: inline-block;
+  padding: 4px 8px;
+  border: var(--rule-thin);
+  background-color: var(--paper);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.eb-stat-spacer {
+  display: inline-block;
+  padding: 4px 0;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.eb-stat-numeral {
+  font-size: var(--type-numeral);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  margin-top: var(--space-1);
+}
+
+.eb-stat-label {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.eb-stat-caption {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+/* 8.7 Footer (Full width ink background, paper text) */
+.eb-footer {
+  width: 100%;
+  background-color: var(--ink);
+  color: var(--paper);
+  border-top: var(--rule-heavy);
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-5);
+}
+
+.eb-footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-bottom: var(--space-5);
+  border-bottom: 1px solid var(--paper);
+}
+
+.eb-footer-title {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.2vw, 1.15rem);
+  font-weight: 600;
+  color: var(--paper);
+}
+
+.eb-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.eb-footer-link-btn,
+.eb-footer-link {
+  appearance: none;
+  border: 1px solid var(--paper);
+  background: transparent;
+  color: var(--paper);
+  min-height: 44px;
+  padding: 10px 18px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.eb-footer-link-btn:hover,
+.eb-footer-link:hover {
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+.eb-footer-stack {
+  padding-top: var(--space-3);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.7;
+  color: var(--paper);
+}
+
+@media (max-width: 1099px) and (min-width: 700px) {
+  .eb-trust-grid,
+  .eb-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 699px) {
+  .eb-trust-grid,
+  .eb-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
